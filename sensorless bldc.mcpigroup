@@ -1,0 +1,6 @@
+[PROJECTS]
+Count=2
+Project0=E:\BLDC PWM\bldc pwm.mcppi
+Project1=sensorless bldc.mcppi
+[ActiveProject]
+Index=1
